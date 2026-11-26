@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+.streamlit/secrets.toml
+
+Blood_Pressure_data.csv
+Diabetes_data.csv
+Heart_Disease_data.csv
